@@ -14,7 +14,7 @@ My home lab is a practical learning environment built to develop my skills in in
 
 Built on a Windows hybrid infrastructure foundation, the lab allows me to explore enterprise technologies, apply industry best practices and develop solutions through real-world scenarios.
 
-**Core Infrastructure:** YOUR-REPOSITORY-URL
+**Core Infrastructure:** https://github.com/Daniel-Cloud-Tech/windows-hybrid-homelab
 
 ## 🚀 Featured Projects
 
