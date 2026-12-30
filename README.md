@@ -10,31 +10,10 @@ My goal is to demonstrate practical engineering skills through real deployments,
 
 ## 🏗️ Enterprise Infrastructure Home Lab
 
-**Current focus:** Building a Windows Hybrid Domain using Microsoft Hyper-V.
-
-This environment will serve as the foundation for future infrastructure projects. Rather than creating isolated labs, I'm developing an interconnected environment where each project builds upon the previous one.
-
-### Lab Architecture
-
-- **Hypervisor:** Microsoft Hyper-V
-- **On-premises:** Windows Server, Active Directory and DNS (planned / in progress)
-- **Hybrid integration:** Microsoft Entra ID and Azure (planned)
-- **Networking:** Virtual switches, subnets, routing and firewall configuration (as implemented)
-- **Future areas:** Endpoint management, monitoring, security, backup and automation
-
-> Architecture diagrams, configuration details and implementation notes will be added as the environment develops.
 
 ## 🚀 Featured Projects
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| # | Hyper-V, Windows Server, Active Directory, hybrid identity | 🚧 In progress |
-| # | VLANs, routing, firewall rules | 📋 Planned |
-| # | Intune, Group Policy, device deployment | 📋 Planned |
-| # | Monitoring, alerting, troubleshooting | 📋 Planned |
-| # | PowerShell, scripting, repeatable deployments | 📋 Planned |
 
-*Replace the # placeholders with repository links as projects are published. Future projects are ideas, not completed work.*
 
 ## 🛠️ Technical Skills
 
@@ -51,7 +30,7 @@ This environment will serve as the foundation for future infrastructure projects
 - pfSense
 
 **Cloud & Endpoint Management**
-- Microsoft Azure / Entra ID (developing hybrid skills)
+- Microsoft Azure / Entra ID 
 - Microsoft Intune
 - Microsoft Configuration Manager (SCCM)
 
@@ -65,7 +44,6 @@ This environment will serve as the foundation for future infrastructure projects
 - Designing and managing hybrid infrastructure
 - Building secure, resilient networks
 - Automating repetitive infrastructure tasks
-- Developing Cisco CCNA networking knowledge
 - Applying enterprise engineering practices in a home lab
 
 ## 📂 How I Document Projects
@@ -81,7 +59,7 @@ Each project repository aims to include:
 
 ## 🎯 Career Focus
 
-I'm continuing to develop my career in infrastructure and network engineering, with a focus on hands-on deployment, troubleshooting, hybrid environments and automation.
+I'm continuing to develop my career in infrastructure and cloud computing, with a focus on hands-on deployment, troubleshooting, hybrid environments and automation.
 
 ## 📫 Connect
 
